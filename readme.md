@@ -14,3 +14,11 @@ human_player:
 | 16888 | 1024 |
 | 16172 | 1024 |
 | 32256 | 2048 |
+
+## Automatic terminal replay / 自动终端演示
+
+[![Render gallery](https://github.com/Kevin0412/2048/actions/workflows/render-gallery.yml/badge.svg)](https://github.com/Kevin0412/2048/actions/workflows/render-gallery.yml)
+
+![DQN terminal replay](docs/generated/terminal.webp)
+
+The checked-in TorchScript policy plays the original Python game engine. Terminal-style screenshots are rendered from the actual board's text representation, not a GUI or a literal terminal capture. Full replay GIF, score CSV and histogram are in the [workflow artifacts](https://github.com/Kevin0412/2048/actions).
